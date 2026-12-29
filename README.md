@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nini 👋
 
-<!--
-**vepkhvadzenini/vepkhvadzenini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **Applied Artificial Intelligence** student at **VILNIUS TECH**, from Georgia 🇬🇪
 
-Here are some ideas to get you started:
+## What I'm working on
+- Learning Python
+- Introduction to Cloud & DevOps at EPAM Campus (Linux, Git, networking, Bash)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+C · Python (basics) · Code::Blocks · gnuplot
+
+## Projects
+- [c-programming-labs](https://github.com/vepkhvadzenini/c-programming-labs): 45 C programs, from loops and arrays to pointers, structures and file handling
+
+## Achievements
+- 4th place finalist, MedTech AI Project (Alte University, 2025)
+- Participant, Data & AI Hackathon (BTU, 2025)
+
+## Languages
+Georgian (native) · English (C1) · German (A2) · Russian (A2) · Lithuanian (beginner)
